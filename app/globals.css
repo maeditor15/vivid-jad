@@ -326,6 +326,8 @@ nav .btn{min-height:46px;padding:0 20px;font-size:15px}
 .clipc .sc{position:relative;overflow:hidden;border-radius:12px;aspect-ratio:16/9}
 .clipc.t .sc{aspect-ratio:9/16;border-radius:24px}
 .clipc .sc iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#000}
+.clipc.t .sc iframe{left:-14%;width:114%}
+.clipc .vposter{position:absolute;inset:0;width:100%;height:100%;border:0;padding:0;cursor:pointer;background:#0a0f24 center/cover no-repeat;z-index:2}
 .clipc .sc svg{position:absolute;inset:0;width:100%;height:100%}
 .clipc .pl{position:absolute;left:50%;top:50%;width:62px;height:62px;margin:-31px;border-radius:50%;background:rgba(255,255,255,.16);border:2px solid #fff;display:grid;place-items:center;transition:transform .3s,background .3s}
 .clipc .pl:after{content:"";border-left:18px solid #fff;border-top:11px solid transparent;border-bottom:11px solid transparent;margin-left:5px}
@@ -432,3 +434,17 @@ nav .btn{min-height:46px;padding:0 20px;font-size:15px}
 .ctend{padding:clamp(90px,12vw,170px) 0 34px;position:relative;overflow:hidden}
 
 @media(prefers-reduced-motion:reduce){.badge .sw,.rec:before{animation:none}.px{transform:none!important}}
+
+.vposter .pl{position:absolute;left:50%;top:50%;width:62px;height:62px;margin:-31px;border-radius:50%;background:rgba(255,255,255,.16);border:2px solid #fff;display:grid;place-items:center;transition:transform .3s,background .3s}
+.vposter .pl:after{content:"";border-left:18px solid #fff;border-top:11px solid transparent;border-bottom:11px solid transparent;margin-left:5px}
+.vposter:hover .pl{transform:scale(1.12);background:var(--cob)}
+.phone .vposter .pl{width:44px;height:44px;margin:-22px}
+.phone .vposter .pl:after{border-left-width:12px;border-top-width:8px;border-bottom-width:8px;margin-left:3px}
+.vt iframe{left:-14%;width:114%}
+.phone .s iframe,.lap .scr .in iframe,.camf .v iframe,.map iframe,.vh iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#000}
+.phone.vt .s iframe{left:-14%;width:114%}
+.lap .scr .in{position:relative}
+.vh{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.5);background:#000}
+.plist li.pick{cursor:pointer;transition:color .2s,padding .2s}
+.plist li.pick:hover,.plist li.on{color:var(--note)}
+.plist li.on{padding-left:8px}
