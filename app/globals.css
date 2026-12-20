@@ -200,6 +200,7 @@ nav .btn{min-height:46px;padding:0 20px;font-size:15px}
 .cut .phones .phone{width:clamp(150px,18vw,250px)}
 .cut .phones .phone:nth-child(1){transform:rotate(-2deg)}
 .cut .phones .phone:nth-child(2){transform:rotate(2deg) translateY(28px)}
+@media(max-width:860px){.cut .phones{padding-bottom:56px}}
 @media(max-width:420px){.cut .phones{gap:14px}.cut .phones .phone{width:calc(50% - 7px)}}
 .full{display:inline-flex;align-items:center;gap:10px;margin-top:40px;background:var(--ink);color:#fff;padding:12px 18px;font:700 13px var(--mono);transform:rotate(-2deg)}
 
