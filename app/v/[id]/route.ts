@@ -4,6 +4,7 @@
 
 // Only the portfolio's own files can be streamed, so this is not an open proxy.
 const ALLOWED = new Set([
+  "1zUS_IBZ4GpCwsVhWVDbMc2TNF_v-Gka1",
   "1Th7CPhBAgpzj45kc_l4bz8HhphCpu_tp",
   "1pX2DgRN_AkW32bEbWrQenUhyJi6yZB7z",
   "1izbLf9_75VJm5pE9FzpW0a9mmaWEy3uS",
