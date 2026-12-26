@@ -29,6 +29,7 @@ To put it online, push this folder to GitHub and import it on Vercel (or Netlify
 | `/portfolio` | `app/portfolio/page.tsx`   | `content/portfolio.ts`|
 | `/about`     | `app/about/page.tsx`       | `content/about.ts`    |
 | `/contact`   | `app/contact/page.tsx`     | `content/contact.ts`  |
+| `/privacy`   | `app/privacy/page.tsx`     | `content/privacy.ts`  |
 
 - `app/layout.tsx`: fonts, the nav, and the blue wire SVG that every page shares.
 - `components/Nav.tsx`: the top nav, which highlights the current page.

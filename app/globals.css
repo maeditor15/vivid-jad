@@ -501,3 +501,13 @@ nav .btn{min-height:46px;padding:0 20px;font-size:15px}
 .wm .wmo{fill:none;stroke:rgba(196,187,168,.45);stroke-width:1.5px;vector-effect:non-scaling-stroke}
 .wm .wmf{opacity:0}
 .wm+.foot{margin-top:clamp(30px,4vw,56px)}
+/* ===== privacy ===== */
+.pvt{font-size:clamp(64px,min(13vw,24vh),220px)}
+.pvs{padding:clamp(60px,8vw,110px) 0;overflow-x:clip}
+.pvs .paper{max-width:820px;margin:0 auto;transform:rotate(-.6deg)}
+.pvs .paper p,.pvs .paper ul{font-size:17px;max-width:none;margin:12px 0 0}
+.pvs .paper ul{padding-left:20px}
+.pvs .paper li+li{margin-top:8px}
+.pvs .paper h3{font-size:clamp(20px,2vw,26px);line-height:1.2;font-stretch:110%;color:var(--cob);margin-top:32px}
+.pvs .paper a{color:var(--cob);text-decoration:underline;text-underline-offset:3px}
+.foot a:hover{color:#dcd6c8}
