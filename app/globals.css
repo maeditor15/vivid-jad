@@ -72,7 +72,7 @@ nav .btn{min-height:46px;padding:0 20px;font-size:15px}
 .card .slot{width:48px;height:9px;border-radius:9px;background:#e6e4df;margin:12px auto 0}
 .card .top{display:flex;gap:12px;padding:14px 16px 6px;align-items:flex-start}
 .card .ph{width:44%;aspect-ratio:3/4;border-radius:10px;background:radial-gradient(circle at 50% 38%,#4f6b5b,#22332a 70%);position:relative;overflow:hidden;flex:none}
-.card .ph:before{content:"AA";position:absolute;inset:0;display:grid;place-items:center;font:400 clamp(28px,3vw,42px) var(--disp);color:#fff;letter-spacing:.04em}
+.card .ph:before{content:"";position:absolute;inset:0;background:url(/asjad-ali.webp) 50% 12%/auto 128% no-repeat}
 .card .ph i{position:absolute;width:12px;height:12px;border-color:#fff;border-style:solid;border-width:0;opacity:.8}
 .card .ph i:nth-child(1){left:6px;top:6px;border-left-width:2px;border-top-width:2px}
 .card .ph i:nth-child(2){right:6px;top:6px;border-right-width:2px;border-top-width:2px}
@@ -289,6 +289,8 @@ nav .btn{min-height:46px;padding:0 20px;font-size:15px}
 @media(max-width:860px){.crow{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:480px){.crow{grid-template-columns:minmax(0,1fr)}}
 .cc{display:block;padding:20px;border-radius:16px;background:rgba(255,255,255,.06);border:1px solid rgba(196,187,168,.25);transition:background .3s,transform .3s}
+.cc.wide{grid-column:span 3}
+@media (max-width:860px){.cc.wide{grid-column:auto}}
 .cc:hover{background:rgba(52,74,62,.35);transform:translateY(-4px)}
 .cc small{display:block;font:700 12px var(--mono);color:#cfc7b6;text-transform:uppercase}
 .cc b{font:700 clamp(22px,2vw,28px)/1.2 var(--hand);overflow-wrap:anywhere}
@@ -367,6 +369,7 @@ nav .btn{min-height:46px;padding:0 20px;font-size:15px}
 .pola .tp{position:absolute;left:50%;top:-14px;width:110px;height:28px;margin-left:-55px;background:rgba(79,107,91,.55)}
 .pola .pic{aspect-ratio:4/5;background:radial-gradient(circle at 50% 38%,#4f6b5b,#22332a 70%);position:relative;display:grid;place-items:center}
 .pola .pic span{font:400 clamp(70px,9vw,120px) var(--disp);color:#fff}
+.pola .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
 .pola .pic i{position:absolute;width:24px;height:24px;border-color:#fff;border-style:solid;border-width:0;opacity:.8}
 .pola .pic i:nth-of-type(1){left:14px;top:14px;border-left-width:2px;border-top-width:2px}
 .pola .pic i:nth-of-type(2){right:14px;top:14px;border-right-width:2px;border-top-width:2px}
