@@ -1,2 +1,33 @@
-// Page markup, kept as static HTML so every animation hook stays intact.
-export const html = "<header class=\"abh grid\">\n  <div class=\"wrap abg\">\n    <div>\n      <div class=\"meta mono\"><span><b>ABOUT · THE EDITOR</b><br>Scene 02 · Behind the cut</span></div>\n      <h1 class=\"ttl abt\" aria-label=\"The editor\"><span class=\"l1 px\" data-x=\"-0.2\">The</span><span class=\"l2 px\" data-x=\"0.15\">Editor<em>.</em></span></h1>\n      <div class=\"tape px\" data-s=\"0.05\" data-wire=\"1,.5\">Asjad Ali ✦ edits as Vivid Jad ✦ Pakistan</div>\n    </div>\n    <div class=\"pola px\" data-s=\"-0.1\" data-m=\"14\" style=\"--r:4deg\">\n      <span class=\"tp\"></span>\n      <div class=\"pic\"><img src=\"/asjad-ali.webp\" alt=\"Asjad Ali, video editor\" width=\"720\" height=\"720\"><i></i><i></i><i></i><i></i></div>\n      <p class=\"hand\">Asjad, in the edit room</p>\n    </div>\n  </div>\n</header>\n<div class=\"tick rot\"><div class=\"r px\" data-x=\"-0.5\" id=\"t5\"></div></div>\n<section class=\"abs grid\">\n  <div class=\"wrap absg\">\n    <div class=\"paper px\" data-s=\"0.03\">\n      <div class=\"est mono\">THE STORY · TAKE 01</div>\n      <h2>Why I edit</h2>\n      <p>Most footage already has a great video hiding in it. My job is to find it: the line that hooks, the pause that lands, the shot that says more than the script.</p>\n      <p>I’ve been editing for 3 years. I edit as <b>Vivid Jad</b>, for creators, founders, brands, real estate teams and YouTube channels. Talking-head reels, e-commerce explainers, documentaries, property tours and faceless YouTube, all cut by one editor from raw folder to final export.</p>\n      <p>That means the person who finds the story is the same person who grades it, mixes it and delivers it. Nothing gets lost between hands.</p>\n      <div class=\"sig hand\">— Asjad</div>\n    </div>\n    <div class=\"abside\" data-wire=\".5,0\">\n      <div class=\"note px\" data-s=\"-0.08\" style=\"position:relative;transform:rotate(4deg);width:min(260px,100%)\">the hook decides if they stay. I start every edit there.</div>\n      <div class=\"tvc px\" data-s=\"-0.04\"><div class=\"tvs\"><b>ANY</b><small>VIDEO FORMAT</small></div></div>\n      <div class=\"tvc px\" data-s=\"-0.12\"><div class=\"tvs\"><b>ANY</b><small>ASPECT RATIO</small></div></div>\n    </div>\n  </div>\n</section>\n<section class=\"vals dgrid\">\n  <div class=\"wrap\">\n    <div class=\"eh\"><h2 class=\"big shadow-cob tilt\" style=\"color:#fff\" data-wire=\"-.02,.5\">How I work</h2><span class=\"hand\">six rules taped above my desk</span></div>\n    <div class=\"vcards\" id=\"vcards\"></div>\n  </div>\n</section>\n<section class=\"tools grid\">\n  <div class=\"wrap\">\n    <div class=\"svh\"><h2 class=\"big shadow-ink tilt\" data-wire=\"-.02,.5\">My toolkit</h2><span class=\"hand\">the apps that live on my desktop ↘</span></div>\n    <div class=\"kb px\" data-s=\"0.04\"><div class=\"kr\" id=\"kr3\"></div><div class=\"space\">RENDER ▶ <small>space bar, pressed at 3 AM</small></div></div>\n  </div>\n</section>\n<section class=\"steps2 grid\">\n  <div class=\"wrap\">\n    <div class=\"svh\"><h2 class=\"big shadow-ink tilt\" data-wire=\"-.02,.5\">From brief to export</h2><span class=\"hand\">four frames, every project</span></div>\n    <div class=\"strip\" id=\"strip\"></div>\n  </div>\n</section>\n<section class=\"pfcta dgrid\">\n  <div class=\"wrap\">\n    <h2 class=\"big shadow-cob tilt\" data-wire=\".02,.5\">Now you know<br>the editor.</h2>\n    <p class=\"hand\">let’s talk about your footage.</p>\n    <div class=\"hrow\"><a class=\"btn pri\" href=\"https://wa.me/923192423938\">Message on WhatsApp</a><a class=\"btn sec\" href=\"/portfolio\">See the work</a></div>\n  </div>\n</section>";
+// Page markup, kept as static HTML. lib/engine.js fills the elements that have ids.
+export const html = `<header class="ph1 two" data-seg="Asjad">
+  <div class="wrap">
+    <div><h1>The editor behind the cut</h1><p class="lead">Asjad Ali, video editor in Pakistan, working with clients anywhere as Vivid Jad.</p></div>
+    <div class="port"><img src="/asjad-ali.webp" alt="Asjad Ali, video editor" width="720" height="720"></div>
+  </div>
+</header>
+<section data-seg="Story">
+  <div class="wrap head story">
+    <h2>Why I edit</h2>
+    <div>
+      <p class="lead">Most footage already has a great video hiding in it. My job is to find it: the line that hooks, the pause that lands, the shot that says more than the script.</p>
+      <p class="lead">I’ve been editing for 3 years, for creators, founders, brands, real estate teams and YouTube channels. The person who finds the story is the same person who grades it, mixes it and delivers it. Nothing gets lost between hands.</p>
+    </div>
+  </div>
+</section>
+<section data-seg="Principles">
+  <div class="wrap"><div class="head"><h2>How I work</h2></div><div class="cells" id="vcards"></div></div>
+</section>
+<section data-seg="Process">
+  <div class="wrap"><div class="head"><h2>From brief to export</h2></div><div class="cells four" id="strip"></div></div>
+</section>
+<section data-seg="Toolkit">
+  <div class="wrap"><div class="head"><h2>My toolkit</h2></div><ul class="apps" id="kr3"></ul></div>
+</section>
+<section class="end" data-seg="Contact">
+  <div class="wrap">
+    <div class="endh"><h2>Let’s talk about your footage</h2><p class="lead">Tell me what you shot and where it’s going.</p></div>
+    <div class="hrow"><a class="btn pri" href="https://wa.me/923192423938">Message on WhatsApp</a><a class="btn sec" href="/portfolio">See the work</a></div>
+    <div class="wm"><svg viewBox="80 20 840 190" role="img" aria-label="Vivid Jad"><defs><radialGradient id="wmg" gradientUnits="userSpaceOnUse" cx="500" cy="120" r="200"><stop offset="0" stop-color="#f7f5f0"/><stop offset=".3" stop-color="#ddd6c7"/><stop offset=".62" stop-color="#a39b88" stop-opacity=".55"/><stop offset="1" stop-color="#c4bba8" stop-opacity="0"/></radialGradient></defs><text class="wmo" x="500" y="180" text-anchor="middle">Vivid Jad</text><text class="wmf" x="500" y="180" text-anchor="middle" fill="url(#wmg)">Vivid Jad</text></svg></div>
+    <div class="foot"><span>© 2026 Vivid Jad, Asjad Ali</span><span id="pk">Pakistan</span><a href="/privacy">Privacy policy</a></div>
+  </div>
+</section>`;

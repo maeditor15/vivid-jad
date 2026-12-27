@@ -1,2 +1,16 @@
-// Page markup, kept as static HTML so every animation hook stays intact.
-export const html = "<header class=\"pfh grid\">\n  <div class=\"wrap\">\n    <div class=\"meta mono\"><span><b>PORTFOLIO · THE BIN</b><br>Any format · any aspect ratio</span><span class=\"rec\">REC <span class=\"tc2\">00:00:00:00</span></span></div>\n    <h1 class=\"ttl pft\" aria-label=\"The work\"><span class=\"l1 px\" data-x=\"-0.2\">The</span><span class=\"l2 px\" data-x=\"0.15\">Work<em>.</em></span></h1>\n    <div class=\"tape px\" data-s=\"0.05\" data-wire=\"1,.5\">Reels ✦ Long-form ✦ Stories ✦ Real estate ✦ YouTube</div>\n    <p class=\"hp\">Every project from the edit bin, sorted the way I sort footage: by the kind of story it tells. Press play on any clip below.</p>\n  </div>\n  <div class=\"cans px\" data-s=\"-0.12\" data-m=\"12\" aria-hidden=\"true\"><i></i><i></i><i></i><span>VIVID JAD · 2026 MASTER REELS</span></div>\n  <div class=\"note pfn px\" data-s=\"-0.06\">pick a bin, press play ↓</div>\n</header>\n<div class=\"tick rot\"><div class=\"r px\" data-x=\"-0.5\" id=\"t4\"></div></div>\n<section class=\"bins grid\">\n  <div class=\"tabs-wrap\"><div class=\"wrap\"><div class=\"tabs\" id=\"tabs\" role=\"tablist\" aria-label=\"Filter by category\"></div></div></div>\n  <div id=\"groups\"></div>\n</section>\n<section class=\"pfcta dgrid\">\n  <div class=\"wrap\">\n    <h2 class=\"big shadow-cob tilt\" data-wire=\".02,.5\">Got footage for<br>the next one?</h2>\n    <p class=\"hand\">send the raw folder, I’ll send back a story.</p>\n    <div class=\"hrow\"><a class=\"btn pri\" href=\"https://wa.me/923192423938\">Message on WhatsApp</a><a class=\"btn sec\" href=\"/contact\">All contact options</a></div>\n  </div>\n</section>";
+// Page markup, kept as static HTML. lib/engine.js fills the elements that have ids.
+export const html = `<header class="ph1" data-seg="Work">
+  <div class="wrap"><h1>Selected work</h1><p class="lead">Reels, long-form, stories, real estate and YouTube. Any format, any aspect ratio. Press play on anything.</p></div>
+</header>
+<section class="bins">
+  <div class="tabs-wrap"><div class="wrap"><div class="tabs" id="tabs" role="tablist" aria-label="Filter by category"></div></div></div>
+  <div id="groups"></div>
+</section>
+<section class="end" data-seg="Contact">
+  <div class="wrap">
+    <div class="endh"><h2>Got footage for the next one?</h2><p class="lead">Send the raw folder, I’ll send back a story.</p></div>
+    <div class="hrow"><a class="btn pri" href="https://wa.me/923192423938">Message on WhatsApp</a><a class="btn sec" href="/contact">All contact options</a></div>
+    <div class="wm"><svg viewBox="80 20 840 190" role="img" aria-label="Vivid Jad"><defs><radialGradient id="wmg" gradientUnits="userSpaceOnUse" cx="500" cy="120" r="200"><stop offset="0" stop-color="#f7f5f0"/><stop offset=".3" stop-color="#ddd6c7"/><stop offset=".62" stop-color="#a39b88" stop-opacity=".55"/><stop offset="1" stop-color="#c4bba8" stop-opacity="0"/></radialGradient></defs><text class="wmo" x="500" y="180" text-anchor="middle">Vivid Jad</text><text class="wmf" x="500" y="180" text-anchor="middle" fill="url(#wmg)">Vivid Jad</text></svg></div>
+    <div class="foot"><span>© 2026 Vivid Jad, Asjad Ali</span><span id="pk">Pakistan</span><a href="/privacy">Privacy policy</a></div>
+  </div>
+</section>`;
