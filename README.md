@@ -47,4 +47,4 @@ To put it online, push this folder to GitHub and import it on Vercel (or Netlify
 - **Zoom journey (Home):** each `.sc` section is one scene; scrolling moves the camera through them. `data-z` sets how near a piece is, so it rushes past sooner. With reduced motion on, Home is a normal page.
 - **Page timeline:** every element with a `data-seg="Name"` attribute becomes a clip on it.
 
-Videos stream from Google Drive through `app/v/[id]/route.ts`. If Drive refuses (it has a download quota), the player falls back to Drive's own embed. Posters are in `public/thumbs/`.
+Short videos are in `public/media/` (`name.mp4`, plus a sharper `name.av1.mp4` for some) and listed in `HOST` in `lib/engine.js`. Long videos stream from Google Drive through `app/v/[id]/route.ts`. If Drive refuses (it has a download quota), the player falls back to Drive's own embed. Posters are in `public/thumbs/`.
