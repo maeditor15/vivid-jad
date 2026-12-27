@@ -1,9 +1,11 @@
 import type { Metadata, Viewport } from "next";
 import Nav from "@/components/Nav";
 import Engine from "@/components/Engine";
+import { SITE, jsonLd } from "@/lib/seo";
 import "./globals.css";
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE),
   title: { default: "Vivid Jad · Asjad Ali, video editor", template: "%s · Vivid Jad" },
   description:
     "Asjad Ali edits as Vivid Jad: reels, talking heads, documentaries, real estate and YouTube videos that people stop scrolling for.",
@@ -24,6 +26,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         />
       </head>
       <body>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
+        />
         <Nav />
         <div id="page">{children}</div>
         <nav id="rail" aria-label="On this page"></nav>
