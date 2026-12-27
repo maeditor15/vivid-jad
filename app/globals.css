@@ -233,6 +233,15 @@ section{position:relative;padding-block:calc(var(--gap)/2)}
 /* zoom journey: one fixed camera view, scenes stacked in depth */
 #rings,#flyers{display:none}
 #fly.on{position:relative}
+#fly.on [data-z],#rings i,#flyers img{will-change:transform,opacity}
+/* page to page: a soft crossfade, with the menu holding still on top */
+.nav{view-transition-name:nav}
+#rail{view-transition-name:rail}
+::view-transition-group(nav),::view-transition-group(rail){z-index:9;animation:none}
+::view-transition-old(nav){display:none}
+::view-transition-new(nav){animation:none}
+::view-transition-old(.pg),::view-transition-new(.pg){animation-duration:.42s;animation-timing-function:cubic-bezier(.4,0,.2,1)}
+@media(prefers-reduced-motion:reduce){::view-transition-old(*),::view-transition-new(*){animation:none!important}}
 #fly.on .cam{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;--ah:calc(100svh - 150px);background:radial-gradient(ellipse at 50% 50%,#1b2721 0,#101713 34%,var(--bg) 70%)}
 #fly.on .sc{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:88px 0 62px;border:0;pointer-events:none}
 #fly.on .sc.now{pointer-events:auto}
