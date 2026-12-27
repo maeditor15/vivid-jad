@@ -20,21 +20,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {/* eslint-disable-next-line @next/next/no-page-custom-font */}
         <link
           rel="stylesheet"
-          href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:ital,wdth,wght@0,62..125,400..900;1,62..125,400..900&family=Caveat:wght@500;700&family=Instrument+Serif&family=Space+Mono:wght@400;700&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400..500&family=Instrument+Sans:wdth,wght@75..100,400..700&display=swap"
         />
       </head>
       <body>
         <Nav />
-        <div id="page" style={{ position: "relative" }}>
-          <svg id="cable" aria-hidden="true">
-            <path className="gl" id="cg" />
-            <path className="ln" id="cl" />
-            <g id="nodes"></g>
-            <circle className="hg" id="hg" r="14" />
-            <circle className="hd" id="hdot" r="5" />
-          </svg>
-          {children}
-        </div>
+        <div id="page">{children}</div>
+        <nav id="rail" aria-label="On this page"></nav>
         <Engine />
       </body>
     </html>
