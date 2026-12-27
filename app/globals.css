@@ -58,9 +58,12 @@ section{position:relative;padding-block:calc(var(--gap)/2)}
 #hero .bgv img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;visibility:hidden}
 #hero .bgv video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .5s}
 #hero .bgv video.on{opacity:1}
+#hero .bgv:has(video.on) img{visibility:hidden;transition:visibility 0s .5s}
 #hero .bgv img.on{visibility:inherit;animation:push 3.8s linear both}
 @keyframes push{from{transform:scale(1.02)}to{transform:scale(1.09)}}
-#hero .bgv:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,17,14,.45),rgba(12,17,14,0) 24%,rgba(12,17,14,0) 58%,rgba(12,17,14,.6) 86%,#0c110e),linear-gradient(90deg,rgba(12,17,14,.78),rgba(12,17,14,.42) 38%,rgba(12,17,14,0) 66%)}
+#hero .bgv:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,17,14,.55),rgba(12,17,14,0) 18%,rgba(12,17,14,0) 66%,rgba(12,17,14,.72) 88%,#0c110e)}
+/* the graphics carry their own text, so they sit beside the headline (above it on phones) and fade into the page */
+@media(min-width:861px){#hero .bgv img,#hero .bgv video{left:41%;width:59%;-webkit-mask-image:linear-gradient(90deg,transparent,rgba(0,0,0,.35) 14%,#000 34%);mask-image:linear-gradient(90deg,transparent,rgba(0,0,0,.35) 14%,#000 34%)}}
 #hero .wrap{width:100%}
 .hcopy{padding-top:130px;padding-bottom:clamp(28px,4vw,52px)}
 .hcopy h1{max-width:9.5em}
@@ -250,7 +253,7 @@ section{position:relative;padding-block:calc(var(--gap)/2)}
 #fly.on .sc.now{pointer-events:auto}
 #fly.on #hero{justify-content:flex-end;min-height:0;padding:0;isolation:auto;overflow:visible}
 #fly.on #hero .bgv{z-index:0}
-@media(max-width:860px){#hero .bgv:after{background:linear-gradient(180deg,rgba(12,17,14,.45),rgba(12,17,14,.1) 20%,rgba(12,17,14,.62) 42%,rgba(12,17,14,.8) 80%,#0c110e)}}
+@media(max-width:860px){#hero .bgv img,#hero .bgv video{height:44%;-webkit-mask-image:linear-gradient(#000 55%,transparent);mask-image:linear-gradient(#000 55%,transparent)}#hero .bgv:after{background:linear-gradient(180deg,rgba(12,17,14,.6),rgba(12,17,14,0) 14%)}}
 #fly.on #hero .wrap{position:relative;z-index:1}
 #fly.on .in{width:100%}
 #fly.on .hcopy{padding-top:84px;padding-bottom:clamp(18px,4svh,52px)}
