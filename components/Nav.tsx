@@ -12,9 +12,9 @@ const LINKS = [
 export default function Nav() {
   const path = usePathname();
   return (
-    <nav>
+    <nav className="nav" aria-label="Main">
       <Link className="logo" href="/">
-        <i></i>VIVID JAD
+        <i></i>Vivid Jad
       </Link>
       <div className="nl" id="nl">
         {LINKS.map((l) => (
