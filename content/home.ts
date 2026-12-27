@@ -42,9 +42,12 @@ export const html = `<div id="fly"><div class="cam">
 <div class="head"><h2 data-z=".35">Documentary</h2><p class="lead" data-z=".1">Music, pacing and a real arc. Teasers, stories and real events.</p></div>
 <div class="row"><div class="fw stage" data-z="0"></div><ul class="bin" data-z=".55"></ul></div>
 </div></section>
-<section class="sc cut" data-cut="estate"><div class="wrap in">
+<section class="sc cut"><div class="wrap in">
 <div class="head"><h2 data-z=".35">Real estate</h2><p class="lead" data-z=".1">From the aerial to the front door in one move. Property reels, city guides and long-form.</p></div>
-<div class="row"><div class="fw stage" data-z="0"></div><ul class="bin" data-z=".55"></ul></div>
+<div class="split">
+<div class="sl" data-cut="estate"><h3 data-z=".3">Long-form</h3><div class="fw stage" data-z="0"></div><ul class="bin" data-z=".55"></ul></div>
+<div class="sr"><h3 data-z=".3">Reels</h3><div class="reels" id="reels"></div></div>
+</div>
 </div></section>
 <section class="sc cut" data-cut="yt"><div class="wrap in">
 <div class="head"><h2 data-z=".35">YouTube automation</h2><p class="lead" data-z=".1">Paced for retention from the first second. Faceless channels, short and long.</p></div>
