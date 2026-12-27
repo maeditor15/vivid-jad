@@ -289,7 +289,7 @@ nav .btn{min-height:46px;padding:0 20px;font-size:15px}
 @media(max-width:860px){.crow{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:480px){.crow{grid-template-columns:minmax(0,1fr)}}
 .cc{display:block;padding:20px;border-radius:16px;background:rgba(255,255,255,.06);border:1px solid rgba(196,187,168,.25);transition:background .3s,transform .3s}
-.cc.wide{grid-column:span 3}
+.cc.wide{grid-column:span 2}
 @media (max-width:860px){.cc.wide{grid-column:auto}}
 .cc:hover{background:rgba(52,74,62,.35);transform:translateY(-4px)}
 .cc small{display:block;font:700 12px var(--mono);color:#cfc7b6;text-transform:uppercase}
