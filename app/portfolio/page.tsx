@@ -1,8 +1,9 @@
+import View from "@/components/View";
 import { html } from "@/content/portfolio";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = { title: "Portfolio" };
 
 export default function Page() {
-  return <main className="view" id="v-portfolio" dangerouslySetInnerHTML={{ __html: html }} />;
+  return <View id="portfolio" html={html} />;
 }
