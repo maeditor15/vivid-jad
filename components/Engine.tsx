@@ -1,5 +1,5 @@
 "use client";
-import { useEffect } from "react";
+import { useEffect, useLayoutEffect } from "react";
 import { usePathname, useRouter } from "next/navigation";
 import { boot } from "@/lib/engine";
 
@@ -9,8 +9,8 @@ export default function Engine() {
   const path = usePathname();
   const router = useRouter();
 
-  // Start the scroll engine for the page that just rendered.
-  useEffect(() => boot(viewFor(path)), [path]);
+  // Start the engine before the new page is painted, so it never shows unstyled first.
+  useLayoutEffect(() => boot(viewFor(path)), [path]);
 
   // Links inside the page markup are plain <a> tags: route them client-side.
   useEffect(() => {
